@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#2563eb);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.todo-box{
+    width:100%;
+    max-width:520px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+h1{
+    color:white;
+    text-align:center;
+    font-size:32px;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+h1 i{
+    color:#ffd43b;
+    margin-left:10px;
+}
+
+.row{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.row input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:16px 20px;
+    border-radius:50px;
+    font-size:16px;
+    background:#fff;
+}
+
+.row button{
+    border:none;
+    outline:none;
+    padding:16px 28px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    color:#fff;
+    background:linear-gradient(45deg,#ff7a18,#ff512f);
+    transition:.3s;
+}
+
+.row button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(255,81,47,.4);
+}
+
+ul li{
+    list-style:none;
+    background:white;
+    margin-bottom:15px;
+    padding:16px 18px;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+ul li:hover{
+    transform:translateX(5px);
+}
+
+.task-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.check{
+    width:24px;
+    height:24px;
+    border:2px solid #6c63ff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    transition:.3s;
+}
+
+.checked .check{
+    background:#22c55e;
+    border:none;
+}
+
+.checked span{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.actions i{
+    margin-left:15px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.edit{
+    color:blue;
+}
+
+.delete{
+    color:orangered;
+}
+
+.actions i:hover{
+    transform:scale(1.2);
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+    color:white;
+    font-weight:600;
+    font-size:18px;
+}
+
+@media(max-width:600px){
+
+    .todo-box{
+        padding:25px;
+    }
+
+    .row{
+        flex-direction:column;
+    }
+
+    .row button{
+        width:100%;
+    }
+
+    h1{
+        font-size:26px;
+    }
+}
